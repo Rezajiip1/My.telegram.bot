@@ -15050,9 +15050,6 @@ async def _callback_panel_handler_impl(client, callback, data: str):
                     "مثال:\n"
                     ".ساخت گپ گروه من mygroup01\n"
                     ".ساخت کانال کانال من mychannel01\n\n"
-                    "اگر آیدی از قبل وجود داشته باشد:\n"
-                    "❌ این اسم آیدی از قبل وجود دارد"
-                ),
 
             }
             try:
