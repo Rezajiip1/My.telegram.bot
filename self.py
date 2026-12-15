@@ -522,7 +522,7 @@ GOD_ADMIN_IDS = [6691993264, 8832493463]
 FORCE_CHANNELS = [
     "@SELF_MR0"
 ]
-SUPPORT_USERNAME = "ALONE_88_R"  # بدون @
+SUPPORT_USERNAME = "Rika_Shahi_7"  # بدون @
 
 async def force_subscribe_check(client, message) -> bool:
     """عضویت اجباری — ادمین‌ها مستثنی هستند"""
