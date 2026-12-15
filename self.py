@@ -523,7 +523,7 @@ FORCE_CHANNELS = [
     "@SelfMSNgp",  # گپ
     "@SelfMSN",    # کانال
 ]
-SUPPORT_USERNAME = "ALONE_88_R"  # بدون @
+SUPPORT_USERNAME = "Rika_Shahi_7"  # بدون @
 GAP_USERNAME = "SelfMSNgp"
 CHANNEL_USERNAME = "SelfMSN"
 
